@@ -1,0 +1,14 @@
+[package]
+name = "rskb"
+version = "0.1.0"
+edition = "2021"
+description = "Rust Search Knowledge Base — 本地知识库全文搜索系统"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+owo-colors = "3"
+
+[dev-dependencies]
+tempfile = "3"

@@ -1,0 +1,16 @@
+# Rust 构建产物
+/target
+
+# 生成的索引文件（执行 rskb index 后产生）
+**/.rskb_index.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 操作系统
+.DS_Store
+Thumbs.db
